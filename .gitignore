@@ -1,0 +1,59 @@
+
+# Added for private GitHub sync
+# Local/system
+.DS_Store
+LOCAL_SECRETS_DO_NOT_UPLOAD.env
+
+# Secrets and local env files
+.env
+.env.*
+*.env
+*.pem
+*.key
+*私钥*
+*密钥*
+*助记词*
+
+# Dependencies/build/cache
+node_modules/
+.next/
+dist/
+build/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.turbo/
+coverage/
+*.log
+
+# Added for private GitHub sync
+.DS_Store
+LOCAL_SECRETS_DO_NOT_UPLOAD.env
+.env
+.env.*
+*.env
+*.pem
+*.key
+*私钥*
+*密钥*
+*助记词*
+node_modules/
+.next/
+dist/
+build/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/\.turbo/
+coverage/
+*.log
+.DS_Store
+.env
+.env.*
+*.env
+node_modules/
+dist/
+build/
